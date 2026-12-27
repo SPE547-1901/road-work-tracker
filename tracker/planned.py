@@ -328,7 +328,7 @@ def refresh_planned(cfg, stored, projects, force=False, offline=False, cache=Non
             continue
         try:
             fetch, build = ADAPTERS[src["type"]]
-            raw = cache.get(sid) if offline and cache else fetch(src, cfg)
+            raw = cache.get(sid) if offline and cache is not None else fetch(src, cfg)
             if raw is None:
                 raise RuntimeError("no cached data")
             if cache is not None:
