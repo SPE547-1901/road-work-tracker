@@ -50,3 +50,16 @@ The pipeline adds `sourceId`, `bbox`, `status`, `firstSeen`, `lastSeen` and `upd
 ## status.json
 
 `{lastRefresh, firstRefresh, sources: {id: {ok, label, projects | error}}, counts: {active, upcoming, ended}, feedHold: {id: n}, news: {items, checked}}`
+
+## Planned (upcoming) projects
+
+Separate from work zones. `tracker/planned.py` reads an agency's multi-year program and writes `planned.json` (`{"items", "sources", "checked"}`), refreshed at most every `everyDays` (default 7) and kept as stored if a source fails. Items have no coordinates or exact dates: `route`, `location`, `counties`, `year` (state fiscal year), `when`, `cost`, and `currentIds` (current work on the same route in the same county). Add to the region config:
+
+```json
+"planned": [
+  {"id": "idot-plan", "type": "idot-xlsx", "label": "IDOT", "district": "8", "page": "<program page>", "annualPage": "<annual list page>"},
+  {"id": "modot-plan", "type": "modot-pdf", "label": "MoDOT", "section": "SL"}
+]
+```
+
+`idot-xlsx` needs only the standard library. `modot-pdf` needs `pdftotext` (poppler-utils). To add another state, write `fetch(src, region)` and `build(raw, src, region)` in `planned.py` and register it in `ADAPTERS`.

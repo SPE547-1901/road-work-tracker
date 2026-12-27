@@ -1,0 +1,88 @@
+           MoDOT’s St Louis District
+TMA: East-West Gateway Council of Governments
+
+(Note: The following MoDOT projects are located inside the East-West Gateway Council of Governments planning area boundary.)
+
+                                                                      PROJECT DESCRIPTION KEY
+                                                                                                                                                     STATE FISCAL YEAR PROJECT
+                          2027-2031 Highway and Bridge Construction Schedule                                                                                 BUDGETING
+                                                                                                                                         Prior      7/2026     7/2027    7/2028       7/2029       7/2030
+                                                                                                                                         Prog.      6/2027     6/2028    6/2029       6/2030       6/2031
+County:                   XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX                                                     Engineering:    99          9          0          0            0            0
+Route:                    Federal:              State:               Local:                 Estimated Total:                    R/W:      0           0         99          0            0            0
+Project No.:              Anticipated Federal Funds*:                                       Award Date:               Construction:       0          0           0         999           0            0
+Length:                   Let With:                                                         Future Cost:                    FFOS:         0          0           0          99           0            0
+MPO:           TIP No.:                                                                                                  Payback:         0          99          0          0            0            0
+
+
+
+                                                                                                  Total project cost estimate.                                                       Dollars funded
+                                                                                                                                                                                     from other
+ Project No.:       SL0304              Anticipated Federal Funds : AC-STBG                                  Award Date : 2029                                            0
+                                                                                                                                                        Construction:              0        0      2,122      0        0
+ Length:            0.00                Let With :                                                           Future Cost : 0
+                                                                                                                                                              FFOS:       0        0        0        0        0        0
+                    Tip No. :
+ MPO:           Y                                                                                                                                           Payback:      0        0        0        0        0        0
+                    7564M-27
+ County:            ST. LOUIS           Pavement resurfacing and replace signals from Westglen Farms Drive to Rte. 141.                                 Engineering:     90       300      400      994       0        0
+
+ Route:             MO 100              Federal:     9,932    State :         2,483    Local :    0       Estimated Total: 12,505                              R/W:       0        0        0        0        0        0
+
+ Project No.:       SL0148              Anticipated Federal Funds : NHPP                                     Award Date : 2028                          Construction:     0        0        0      10,721     0        0
+
+ Length:            5.93                Let With :                                                           Future Cost : 0                                  FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7321E-24                                                                                                                        Payback:      0        0        0        0        0        0
+                                        Payment to Manchester to add sidewalk from Rte. 141 to west of Knollhaven Drive. $1,340,362 Cost Share          Engineering:      3        5        0        0        0        0
+ County:            ST. LOUIS
+                                        funds.
+                                                                                                                                                               R/W:       0        0        0        0        0        0
+ Route:             MO 100              Federal:     872      State :         218      Local :    0       Estimated Total: 1,348
+                                                                                                                                                        Construction:    255     1,085      0        0        0        0
+ Project No.:       SL0251              Anticipated Federal Funds : NHPP                                     Award Date : /
+ Length:            0.45                Let With :                                                           Future Cost : 0                                  FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7394T-26                                                                                                                        Payback:      0        0        0        0        0        0
+                                        Signal optimization from Shepard Road to The Legends Parkway and modify turn lanes at Eureka High               Engineering:     65       500       0        0        0        0
+ County:            ST. LOUIS           School, 5th Street, and I-44. $2,260,000 Congestion Mitigation and Air Quality Improvement Program funds.
+                                                                                                                                                               R/W:       0        0        0        0        0        0
+ Route:             MO 109              Federal:     2,208    State :         552      Local :    0       Estimated Total: 2,825                        Construction:     0      2,260      0        0        0        0
+ Project No.:       SL0295              Anticipated Federal Funds : CMAQ                                     Award Date : 6/2027
+                                                                                                                                                              FFOS:       0      2,260      0        0        0        0
+ Length:            8.12                Let With :                                                           Future Cost : 0
+ MPO:           Y Tip No. : 7448-27                                                                                                                         Payback:      0        0        0        0        0        0
+
+ County:            ST. LOUIS           Pavement resurfacing, replace signage, upgrade lighting, and guardrail from I-70 to Engler Avenue.              Engineering:     128      218       0        0        0        0
+
+ Route:             MO 115              Federal:     2,133    State :         533      Local :    0       Estimated Total: 2,794                               R/W:       0        0        0        0        0        0
+
+ Project No.:       SL0172              Anticipated Federal Funds : NHPP                                     Award Date : 11/2026                       Construction:     0      2,448      0        0        0        0
+
+ Length:            1.32                Let With : SL0249                                                    Future Cost : 0                                  FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7321Y-24                                                                                                                        Payback:      0        0        0        0        0        0
+
+
+
+
+Jun 2, 2026                Section 4 - 14                               District : ST. LOUIS                                     TMA                     Dollars in Thousands
+
+                                                                                                                                                                                  STATE FISCAL YEAR PROJECT
+                                                                                                                                                        a
+                                                                                                                                                                                          BUDGETING
+                    2027 - 2031 Highway and Bridge Construction Schedule                                                                                a                   Prior    7/2026   7/2027   7/2028   7/2029   7/2030
+                                                                                                                                                        a                   Prog     6/2027   6/2028   6/2029   6/2030   6/2031
+                                         Bridge rehabilitation over Rte. 370 at Taussig Avenue, West St. Louis Mills Boulevard, and Rte. 141. Project       Engineering:     145      263      658       0        0        0
+ County:           ST. LOUIS
+                                         involves bridges A4919, A4920, and A7015.
+                                                                                                                                                                   R/W:       0        0        0        0        0        0
+ Route:            MO 141                Federal:     6,236    State :         1,559    Local :    0        Estimated Total: 7,940
+                                                                                                                                                            Construction:     0        0      6,874      0        0        0
+ Project No.:      SL0025                Anticipated Federal Funds : NHPP                                     Award Date : 2027
+ Length:           0.22                  Let With :                                                           Future Cost : 0                                     FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7228A-23                                                                                                                            Payback:      0        0        0        0        0        0
+
+ County:           ST. LOUIS             Pavement resurfacing, replace signage, and guardrail from Rte. 370 to I-70.                                        Engineering:     30       263       0        0        0        0
+
