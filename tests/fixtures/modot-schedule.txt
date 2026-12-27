@@ -1,0 +1,544 @@
+           MoDOT’s St Louis District
+TMA: East-West Gateway Council of Governments
+
+(Note: The following MoDOT projects are located inside the East-West Gateway Council of Governments planning area boundary.)
+                                                                      PROJECT DESCRIPTION KEY
+                                                                                                                                                     STATE FISCAL YEAR PROJECT
+                          2027-2031 Highway and Bridge Construction Schedule                                                                                 BUDGETING
+                                                                                                                                         Prior      7/2026     7/2027    7/2028       7/2029       7/2030
+                                                                                                                                         Prog.      6/2027     6/2028    6/2029       6/2030       6/2031
+County:                   XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX                                                     Engineering:    99          9          0          0            0            0
+Route:                    Federal:              State:               Local:                 Estimated Total:                    R/W:      0           0         99          0            0            0
+Project No.:              Anticipated Federal Funds*:                                       Award Date:               Construction:       0          0           0         999           0            0
+Length:                   Let With:                                                         Future Cost:                    FFOS:         0          0           0          99           0            0
+MPO:           TIP No.:                                                                                                  Payback:         0          99          0          0            0            0
+
+
+
+                                                                                                  Total project cost estimate.                                                       Dollars funded
+                                                                                                                                                                                     from other
+                                                                                          Federal, Adv CN, State and                                                                 sources.
+                                                                                          Local share of project costs.
+                                                                                                                                                                                Dollars for construction,
+                                            Anticipated Federal                                                                                                                 contingency & other non-
+                                                                          Year project is to be awarded to begin               Dollars programmed
+                                            Funding Category*                                                                                                                   contractuals.
+                                                                          construction (Month and year shown for               in previous STIPs.
+                                                                          2027. Calendar year only beyond 2027.)                                                        Dollars for right of way
+                                Projects let in combination.                                                                                                            (land acquisition).
+                            Transportation Improvement Program                Estimated cost range beyond 2031
+                            number (Subject to the approval of the                                                                                              Dollars to be paid back for
+                            governing Metropolitan Planning          *Anticipated Federal Funding Category:                                                     accelerating the project.
+                            Organizaton.)                            CMAQ - Congestion Mitigation and Air Quality.
+                                                                       * Usually 80% Federal & 20% State funds.                                           Dollars for engineering that include
+                           Project description and location.         Other - usually 80% Federal & 20% State funds.                                       preliminary engineering, construction
+                           County location of project                NHFP - National Highway Freight Program.                                             engineering and right of way incidentals.
+                                                                       * Usually 80% Federal & 20% State funds.
+                           Route location of project                                                                                                Construction contingency applied to
+                                                                       * Sometimes 90% Federal & 10% State funds.
+                     Project number used to track                    NHPP - National Highway Performance Program.                                   construction cost in the year the project is
+                     project costs.                                    * Usually 80% Federal & 20% State funds.                                     awarded.
+                                                                       * Sometimes 90% Federal & 10% State funds.
+                   Total length in 1/100 miles.                      Safety - usually 90% Federal & 10% State funds.                                Three percent project growth factor
+                                                                     State - No federal funds, state only funded.                                   compounded annually is applied to right of
+                 Metropolitan Planning Organization (Y/N)
+                                                                                                                                                    way and construction costs in program
+                                                                     STBG - Surface Transportation Block Grant.
+                                                                                                                                                    years 2, 3, 4 and 5.
+                                                                       * Usually 80% Federal & 20% State funds.
+                                                                     Protect - Promoting Resilient Operations for Transformative,                   No inflation is applied to the Funding From
+                                                                       Efficient, and Cost-Saving Transportation Program.                           Other Sources (FFOS), Payments or
+                                                                       *Usually 80% Federal & 20% State funds.                                      Paybacks.
+                                                                     CRP - Carbon Reduction Program.
+(All Costs in Thousands)                                                *Usually 80% Federal & 20% State funds.
+                                                                                                                                                                                    STATE FISCAL YEAR PROJECT
+                                                                                                                                                          a
+                                                                                                                                                                                            BUDGETING
+                    2027 - 2031 Highway and Bridge Construction Schedule                                                                                  a                   Prior    7/2026   7/2027   7/2028   7/2029   7/2030
+                                                                                                                                                          a                   Prog     6/2027   6/2028   6/2029   6/2030   6/2031
+                                           Replace signals at Rte. AT and on South Woods Mill Road at South Outer Forty Drive in St. Louis County.            Engineering:     50       30       95        0        0        0
+ County:           FRANKLIN
+                                                                                                                                                                     R/W:       0       50        0        0        0        0
+ Route:            MO 100                  Federal:     1,122    State :         280      Local :    0       Estimated Total: 1,452
+                                                                                                                                                              Construction:     0        0      1,227      0        0        0
+ Project No.:      6S3583B                 Anticipated Federal Funds : NHPP                                     Award Date : 2028
+ Length:           0.13                    Let With :                                                           Future Cost : 0                                     FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7265N-24                                                                                                                              Payback:      0        0        0        0        0        0
+                                           Pavement resurfacing, upgrade guardrail, signage, signals, and add pavement markings for bike lanes from 0.3       Engineering:     571      201      641       0        0        0
+ County:           FRANKLIN                mile west of Rte. KK to Washington Crossing Street and bridge rehabilitation over St. Johns Creek. Project
+                                           involves bridge J0961. $1,699,000 Open Container funds.                                                                   R/W:       0        0        0        0        0        0
+ Route:            MO 100                  Adv. CN:     5,987    State :         1,497    Local :    0       Estimated Total: 8,055                           Construction:     0        0      6,642      0        0        0
+ Project No.:      SL0155                  Anticipated Federal Funds : AC-STBG                                  Award Date : 2028
+                                                                                                                                                                    FFOS:       0        0        0        0        0        0
+ Length:           3.79                    Let With :                                                           Future Cost : 0
+ MPO:           Y Tip No. : 7321K-24                                                                                                                              Payback:      0        0        0        0        0        0
+
+ County:           FRANKLIN                Payment to Washington to add intersection turn lane at International Avenue.                                       Engineering:      1        2        0        0        0        0
+
+ Route:            MO 100                  Federal:     190      State :         48       Local :    0       Estimated Total: 239                                    R/W:       0        0        0        0        0        0
+
+ Project No.:      SL0296                  Anticipated Federal Funds : NHPP                                     Award Date : /                                Construction:     0       236       0        0        0        0
+
+ Length:           0.09                    Let With :                                                           Future Cost : 0                                     FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7563V-27                                                                                                                              Payback:      0        0        0        0        0        0
+                                           Pavement resurfacing, upgrade guardrail, signage, signals from west of Springfield Road to south of Rte. K,        Engineering:     235      50       350      699       0        0
+ County:           FRANKLIN                and bridge rehabilitation over the Meramec River and on Rte. H over Calico Road. Project involves bridges
+                                           A3967 and A4795.                                                                                                          R/W:       0        0        0        0        0        0
+ Route:            MO 185                  Adv. CN:     7,054    State :         1,764    Local :    0       Estimated Total: 9,053                           Construction:     0        0        0      7,719      0        0
+ Project No.:      SL0156                  Anticipated Federal Funds : AC-STBG                                  Award Date : 2029
+                                                                                                                                                                    FFOS:       0        0        0        0        0        0
+ Length:           5.78                    Let With :                                                           Future Cost : 0
+ MPO:           Y Tip No. : 7321L-24                                                                                                                              Payback:      0        0        0        0        0        0
+                                           Bridge replacement and rebuild pavement from 1.3 miles east of Bethel Church Road to 0.1 mile west of Oak          Engineering:     690       5       464       0        0        0
+ County:           FRANKLIN                Grove Church Road and upgrade pedestrian facilities to comply with the ADA Transition Plan at Bardot
+                                           Street. Project involves bridges H0994 and H0995.                                                                         R/W:      75        0        0        0        0        0
+ Route:            MO 30                   Federal:     5,880    State :         1,470    Local :    0       Estimated Total: 8,115                           Construction:     0        0      6,881      0        0        0
+ Project No.:      6S3435B                 Anticipated Federal Funds : NHPP                                     Award Date : 2027
+                                                                                                                                                                    FFOS:       0        0        0        0        0        0
+ Length:           0.85                    Let With :                                                           Future Cost : 0
+ MPO:           Y Tip No. : 7372K-25                                                                                                                              Payback:      0        0        0        0        0        0
+
+
+
+
+Jun 2, 2026                Section 4 - 1                                   District : ST. LOUIS                                     TMA                        Dollars in Thousands
+                                                                                                                                                                                        STATE FISCAL YEAR PROJECT
+                                                                                                                                                              a
+                                                                                                                                                                                                BUDGETING
+                    2027 - 2031 Highway and Bridge Construction Schedule                                                                                      a                   Prior    7/2026   7/2027   7/2028   7/2029   7/2030
+                                                                                                                                                              a                   Prog     6/2027   6/2028   6/2029   6/2030   6/2031
+                                           Pavement resurfacing, replace signage, upgrade guardrail from 0.3 mile west of Rte. 185 to 0.5 mile east of Rte.       Engineering:    1,702    1,600      0        0        0        0
+ County:           FRANKLIN                30, rest area, weigh scale site improvements, and ramp extensions in St. Clair. Project involves bridge A2049.
+                                           $13,472,000 General Services Operation funds.                                                                                 R/W:      20        0        0        0        0        0
+ Route:            IS 44                   Federal:     21,128   State :         2,347    Local :    0         Estimated Total: 25,197                            Construction:     0      21,875     0        0        0        0
+ Project No.:      SL0038                  Anticipated Federal Funds : NHPP                                      Award Date : 9/2026
+                                                                                                                                                                        FFOS:      20      13,452     0        0        0        0
+ Length:           15.97                   Let With :                                                            Future Cost : 0
+ MPO:           Y Tip No. : 7228N-23                                                                                                                                  Payback:      0        0        0        0        0        0
+
+ County:           FRANKLIN                Pavement resurfacing and upgrade guardrail from Rte. 100 to Viaduct Street.                                            Engineering:     647      500      361       0        0        0
+
+ Route:            IS 44                   Federal:     4,928    State :         548      Local :    0         Estimated Total: 6,123                                    R/W:       0        0        0        0        0        0
+
+ Project No.:      SL0048                  Anticipated Federal Funds : NHPP                                      Award Date : 2027                                Construction:     0        0      4,615      0        0        0
+
+ Length:           4.75                    Let With :                                                            Future Cost : 0                                        FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7228X-23                                                                                                                                  Payback:      0        0        0        0        0        0
+                                           Interchange improvements at Rte. 50, intersection improvements at Rte. AT and Rte. 50, bridge painting at              Engineering:    3,436    10,240     0        0        0        0
+ County:           FRANKLIN                Rte. 50, Rte. AH, and Outer Road I-44, bridge rehabilitation over Birch Creek, and culvert rehabilitation 0.3
+                                           mile east of Old Hwy. 50. Design-Build project.                                                                               R/W:       0      3,000      0        0        0        0
+ Route:            IS 44                   Federal:     51,729   State :         5,748    Local :    0         Estimated Total: 60,913                            Construction:     0      44,237     0        0        0        0
+ Project No.:      SL0297                  Anticipated Federal Funds : NHPP                                      Award Date : 2/2027
+                                                                                                                                                                        FFOS:       0        0        0        0        0        0
+ Length:           1.40                    Let With :                                                            Future Cost : 0
+ MPO:           Y Tip No. : 7499A                                                                                                                                     Payback:      0        0        0        0        0        0
+                                           Safety and capacity improvements from Rte. 100 to I-44 and bridge rehabilitation over the Bourbeuse River              Engineering:    4,209    3,700    6,367      0        0        0
+ County:           FRANKLIN
+                                           (Phase I). Project involves bridges A3961 and A4047.
+                                                                                                                                                                         R/W:       0      2,060      0        0        0        0
+ Route:            MO 47                   Federal:     73,333   State :         18,333   Local :    0         Estimated Total: 95,875
+                                                                                                                                                                  Construction:     0        0      79,539     0        0        0
+ Project No.:      SL0082                  Anticipated Federal Funds : NHPP                                      Award Date : 2028
+ Length:           12.70                   Let With :                                                            Future Cost : 0                                        FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7218A-23                                                                                                                                  Payback:      0        0        0        0        0        0
+
+ County:           FRANKLIN                Pavement resurfacing form Cradwell Street to Rte. 30.                                                                  Engineering:      0        1        1       10       10       37
+
+ Route:            MO 47                   Federal:     407      State :         102      Local :    0         Estimated Total: 509                                      R/W:       0        0        0        0        0        0
+
+ Project No.:      SL0343                  Anticipated Federal Funds : NHPP                                      Award Date : 2031                                Construction:     0        0        0        0        0       450
+
+ Length:           1.25                    Let With :                                                            Future Cost : 0                                        FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7564A-27                                                                                                                                  Payback:      0        0        0        0        0        0
+
+
+
+
+Jun 2, 2026                Section 4 - 2                                   District : ST. LOUIS                                       TMA                          Dollars in Thousands
+                                                                                                                                                                              STATE FISCAL YEAR PROJECT
+                                                                                                                                                    a
+                                                                                                                                                                                      BUDGETING
+                     2027 - 2031 Highway and Bridge Construction Schedule                                                                           a                   Prior    7/2026   7/2027   7/2028   7/2029   7/2030
+                                                                                                                                                    a                   Prog     6/2027   6/2028   6/2029   6/2030   6/2031
+ County:            ST. CHARLES         Job Order Contracting for guardrail repair at various locations in St. Charles County.                          Engineering:      0        1        1       141       0        0
+ Route:             VARIOUS             Adv. CN:     1,812    State :         453      Local :    0       Estimated Total: 2,265                               R/W:       0        0        0        0        0        0
+ Project No.:       SL0304              Anticipated Federal Funds : AC-STBG                                  Award Date : 2029                                            0
+                                                                                                                                                        Construction:              0        0      2,122      0        0
+ Length:            0.00                Let With :                                                           Future Cost : 0
+                                                                                                                                                              FFOS:       0        0        0        0        0        0
+                    Tip No. :
+ MPO:           Y                                                                                                                                           Payback:      0        0        0        0        0        0
+                    7564M-27
+ County:            ST. LOUIS           Pavement resurfacing and replace signals from Westglen Farms Drive to Rte. 141.                                 Engineering:     90       300      400      994       0        0
+
+ Route:             MO 100              Federal:     9,932    State :         2,483    Local :    0       Estimated Total: 12,505                              R/W:       0        0        0        0        0        0
+
+ Project No.:       SL0148              Anticipated Federal Funds : NHPP                                     Award Date : 2028                          Construction:     0        0        0      10,721     0        0
+
+ Length:            5.93                Let With :                                                           Future Cost : 0                                  FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7321E-24                                                                                                                        Payback:      0        0        0        0        0        0
+                                        Payment to Manchester to add sidewalk from Rte. 141 to west of Knollhaven Drive. $1,340,362 Cost Share          Engineering:      3        5        0        0        0        0
+ County:            ST. LOUIS
+                                        funds.
+                                                                                                                                                               R/W:       0        0        0        0        0        0
+ Route:             MO 100              Federal:     872      State :         218      Local :    0       Estimated Total: 1,348
+                                                                                                                                                        Construction:    255     1,085      0        0        0        0
+ Project No.:       SL0251              Anticipated Federal Funds : NHPP                                     Award Date : /
+ Length:            0.45                Let With :                                                           Future Cost : 0                                  FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7394T-26                                                                                                                        Payback:      0        0        0        0        0        0
+                                        Signal optimization from Shepard Road to The Legends Parkway and modify turn lanes at Eureka High               Engineering:     65       500       0        0        0        0
+ County:            ST. LOUIS           School, 5th Street, and I-44. $2,260,000 Congestion Mitigation and Air Quality Improvement Program funds.
+                                                                                                                                                               R/W:       0        0        0        0        0        0
+ Route:             MO 109              Federal:     2,208    State :         552      Local :    0       Estimated Total: 2,825                        Construction:     0      2,260      0        0        0        0
+ Project No.:       SL0295              Anticipated Federal Funds : CMAQ                                     Award Date : 6/2027
+                                                                                                                                                              FFOS:       0      2,260      0        0        0        0
+ Length:            8.12                Let With :                                                           Future Cost : 0
+ MPO:           Y Tip No. : 7448-27                                                                                                                         Payback:      0        0        0        0        0        0
+
+ County:            ST. LOUIS           Pavement resurfacing, replace signage, upgrade lighting, and guardrail from I-70 to Engler Avenue.              Engineering:     128      218       0        0        0        0
+
+ Route:             MO 115              Federal:     2,133    State :         533      Local :    0       Estimated Total: 2,794                               R/W:       0        0        0        0        0        0
+
+ Project No.:       SL0172              Anticipated Federal Funds : NHPP                                     Award Date : 11/2026                       Construction:     0      2,448      0        0        0        0
+
+ Length:            1.32                Let With : SL0249                                                    Future Cost : 0                                  FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7321Y-24                                                                                                                        Payback:      0        0        0        0        0        0
+
+
+
+
+Jun 2, 2026                Section 4 - 14                               District : ST. LOUIS                                     TMA                     Dollars in Thousands
+                                                                                                                                                                                       STATE FISCAL YEAR PROJECT
+                                                                                                                                                             a
+                                                                                                                                                                                               BUDGETING
+                    2027 - 2031 Highway and Bridge Construction Schedule                                                                                     a                   Prior    7/2026   7/2027   7/2028   7/2029   7/2030
+                                                                                                                                                             a                   Prog     6/2027   6/2028   6/2029   6/2030   6/2031
+                                         Signal optimization from Schuetz Road to Ogden Avenue. $2,169,690 Congestion Mitigation and Air Quality                 Engineering:     180      159       0        0        0        0
+ County:           ST. LOUIS
+                                         Improvement Program funds.
+                                                                                                                                                                        R/W:       0        0        0        0        0        0
+ Route:            RT D                  Federal:      2,026    State :         506      Local :     0         Estimated Total: 2,712
+                                                                                                                                                                 Construction:     0      2,373      0        0        0        0
+ Project No.:      SL0232                Anticipated Federal Funds : CMAQ                                        Award Date : 6/2027
+ Length:           7.64                  Let With :                                                              Future Cost : 0                                       FFOS:      160     2,010      0        0        0        0
+
+ MPO:           Y Tip No. : 7360D-25                                                                                                                                 Payback:      0        0        0        0        0        0
+                                         Pavement resurfacing, replace signals, upgrade pedestrian facilities on Frost Avenue, and Airport Road under            Engineering:     38       70       227       0        0        0
+ County:           ST. LOUIS
+                                         I-170.
+                                                                                                                                                                        R/W:       0        0        0        0        0        0
+ Route:            CST FROST AVE Adv. CN:              1,373    State :         343      Local :     0         Estimated Total: 1,754
+                                                                                                                                                                 Construction:     0        0      1,419      0        0        0
+ Project No.:      SL0243                Anticipated Federal Funds : AC-STBG                                     Award Date : 2028
+ Length:           0.11                  Let With :                                                              Future Cost : 0                                       FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7394N-26                                                                                                                                 Payback:      0        0        0        0        0        0
+ County:           ST. LOUIS             Bridge replacement at the I-270 and I-70 interchange. Project involves bridges A3764 and A3766.                         Engineering:    2,330     130      90      3,027      0        0
+                   RP IS270E TO                                                                                                                                         R/W:       0        0        0        0        0        0
+ Route:                                  Federal:      39,914   State :         9,979    Local :     0         Estimated Total: 52,223
+                   IS70W
+                                                                                                                                                                 Construction:     0        0        0      46,646     0        0
+ Project No.:      SL0086                Anticipated Federal Funds : NHPP                                        Award Date : 2029
+ Length:           0.06                  Let With :                                                              Future Cost : 0                                       FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7230C-23                                                                                                                                 Payback:      0        0        0        0        0        0
+                                         Bridge washing on I-270, I-70, I-170, I-55, I-44, I-64, Rte. 100, Rte. 141, and Rte. 370. Project involves bridge       Engineering:      5       10       10       50       97        0
+ County:           ST. LOUIS             A2926, A3764, A3766, A4650, A4651, A4652, A4653, A4881, A4882, A5093, A5411, A5412, A5682, A6370,
+                                         A6371, A8013, A8014, and A8375.                                                                                                R/W:       0        0        0        0        0        0
+                RP IS270W TO
+ Route:                            Federal:      1,050    State :               262      Local :     0         Estimated Total: 1,317                            Construction:     0        0        0        0      1,145      0
+                IS170E
+ Project No.:   SL0264             Anticipated Federal Funds : NHPP                                              Award Date : 2030                                     FFOS:       0        0        0        0        0        0
+ Length:        2.73               Let With :                                                                    Future Cost : 0
+ MPO:         Y Tip No. : 7394A-26                                                                                                                                   Payback:      0        0        0        0        0        0
+ County:           ST. LOUIS             Bridge rehabilitation on ramps between I-170 and I-64. Project involves bridges A8013 and A8014.                        Engineering:     337      92        0        0        0        0
+                   RP IS64E TO                                                                                                                                          R/W:       0        0        0        0        0        0
+ Route:                                  Federal:      1,091    State :         273      Local :     0         Estimated Total: 1,701
+                   IS170W
+                                                                                                                                                                 Construction:     0      1,272      0        0        0        0
+ Project No.:      6I3634                Anticipated Federal Funds : NHPP                                        Award Date : 2/2027
+ Length:           0.24                  Let With : 6I3567                                                       Future Cost : 0                                       FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7216C-22                                                                                                                                 Payback:      0        0        0        0        0        0
+
+
+
+
+Jun 2, 2026                 Section 4 - 26                                District : ST. LOUIS                                      TMA                           Dollars in Thousands
+                                                                                                                                                                                STATE FISCAL YEAR PROJECT
+                                                                                                                                                      a
+                                                                                                                                                                                        BUDGETING
+                    2027 - 2031 Highway and Bridge Construction Schedule                                                                              a                   Prior    7/2026   7/2027   7/2028   7/2029   7/2030
+                                                                                                                                                      a                   Prog     6/2027   6/2028   6/2029   6/2030   6/2031
+                                         Bridge preventative maintenance north of Gratiot Street to Park Avenue. Project involves bridges A3162 and       Engineering:     35       40       81        0        0        0
+ County:           ST. LOUIS CITY
+                                         L0361.
+                                                                                                                                                                 R/W:       0        0        0        0        0        0
+ Route:            IS 44                 Federal:     1,137    State :         126      Local :   0       Estimated Total: 1,298
+                                                                                                                                                          Construction:     0        0      1,142      0        0        0
+ Project No.:      SL0205                Anticipated Federal Funds : NHPP                                   Award Date : 2028
+ Length:           0.58                  Let With : SL0205B                                                 Future Cost : 0                                     FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7372E-25                                                                                                                          Payback:      0        0        0        0        0        0
+
+ County:           ST. LOUIS CITY Bridge rehabilitation from north of Biddle Street to Washington Avenue. Project involves bridge L0815.                  Engineering:     100     1,000    1,000    2,000    2,614      0
+
+ Route:            IS 44                 Federal:     41,979   State :         4,664    Local :   0       Estimated Total: 46,743                                R/W:       0        0        0        0        0        0
+
+ Project No.:      SL0263                Anticipated Federal Funds : NHPP                                   Award Date : 2030                             Construction:     0        0        0        0      40,029     0
+
+ Length:           0.49                  Let With :                                                         Future Cost : 0                                     FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7395E-26                                                                                                                          Payback:      0        0        0        0        0        0
+
+ County:           ST. LOUIS CITY Bridge painting from Gratiot Street to Park Avenue. Project involves bridge A3162 and L0361.                            Engineering:     50      1,000    1,000    1,000    3,023      0
+
+ Route:            IS 44                 Federal:     45,162   State :         5,018    Local :   0       Estimated Total: 50,230                                R/W:       0        0        0        0        0        0
+
+ Project No.:      SL0262                Anticipated Federal Funds : NHPP                                   Award Date : 2030                             Construction:     0        0        0        0      44,157     0
+
+ Length:           0.58                  Let With :                                                         Future Cost : 0                                     FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7395K-26                                                                                                                          Payback:      0        0        0        0        0        0
+                                  Bridge preventative maintenance over the Mississippi River. Project involves bridge A1500. $281,520 IDOT                Engineering:     40       45       44        0        0        0
+ County:           ST. LOUIS CITY
+                                  funds.
+                                                                                                                                                                 R/W:       0        0        0        0        0        0
+ Route:            IS 55                 Federal:     388      State :         0        Local :   281     Estimated Total: 709
+                                                                                                                                                          Construction:     0        0       580       0        0        0
+ Project No.:      SL0205B               Anticipated Federal Funds : NHPP                                   Award Date : 2028
+ Length:           0.21                  Let With : SL0205                                                  Future Cost : 0                                     FFOS:       0        0       281       0        0        0
+
+ MPO:           Y Tip No. : 7395H-26                                                                                                                          Payback:      0        0        0        0        0        0
+                                  Bridge rehabilitation over Vandeventer Avenue ramp to westbound I-64, Sarah Street, upgrade median                      Engineering:     87       620       0        0        0        0
+ County:           ST. LOUIS CITY barrier, drainage, and lighting from Sarah Street to 0.1 west of Grand Boulevard. Project involves bridges
+                                  A3651, A3893, and L0669.                                                                                                       R/W:       0        0        0        0        0        0
+ Route:            IS 64                 Federal:     8,293    State :         921      Local :   0       Estimated Total: 9,301                          Construction:     0      8,594      0        0        0        0
+ Project No.:      6I3441                Anticipated Federal Funds : NHPP                                   Award Date : 6/2027
+                                                                                                                                                                FFOS:       0        0        0        0        0        0
+ Length:           0.85                  Let With : 6I3502 6I3503 6I3574 SL0087                             Future Cost : 0
+ MPO:           Y Tip No. : 6991P-20                                                                                                                          Payback:      0        0        0        0        0        0
+
+
+
+
+Jun 2, 2026                 Section 4 - 30                               District : ST. LOUIS                                    TMA                       Dollars in Thousands
+                                                                                                                                                                                 STATE FISCAL YEAR PROJECT
+                                                                                                                                                       a
+                                                                                                                                                                                         BUDGETING
+                    2027 - 2031 Highway and Bridge Construction Schedule                                                                               a                   Prior    7/2026   7/2027   7/2028   7/2029   7/2030
+                                                                                                                                                       a                   Prog     6/2027   6/2028   6/2029   6/2030   6/2031
+ County:           ST. LOUIS CITY Bridge replacement over Vandeventer Avenue and Clayton Avenue. Project involves bridge L0667.                            Engineering:    6,761    4,191      0        0        0        0
+
+ Route:            IS 64                 Federal:     50,665   State :         5,629    Local :   0        Estimated Total: 64,075                                R/W:     1,020      0        0        0        0        0
+
+ Project No.:      6I3502                Anticipated Federal Funds : NHPP                                    Award Date : 6/2027                           Construction:     0      52,103     0        0        0        0
+
+ Length:           0.57                  Let With : 6I3441 6I3503 6I3574 SL0087                              Future Cost : 0                                     FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 6991Q-20                                                                                                                           Payback:      0        0        0        0        0        0
+                                  Bridge replacement at Market St., modify interchange configuration at Grand Blvd. and Forest Park Ave., add              Engineering:    3,800    2,439      0        0        0        0
+ County:           ST. LOUIS CITY roundabout at Bernard St. and Spruce St. and add bicycle/pedestrian trails from Grand Blvd. to Compton
+                                  Ave. Project involves bridge A0549, A3636, A0835, and A0832.                                                                    R/W:       0      1,000      0        0        0        0
+ Route:            IS 64                 Federal:     28,193   State :         3,133    Local :   0        Estimated Total: 35,126                         Construction:     0      27,887     0        0        0        0
+ Project No.:      SL0087                Anticipated Federal Funds : NHPP                                    Award Date : 6/2027
+                                                                                                                                                                 FFOS:       0        0        0        0        0        0
+ Length:           1.63                  Let With : 6I3441 6I3502 6I3503 6I3574                              Future Cost : 0
+ MPO:           Y Tip No. : 7230D-23                                                                                                                           Payback:      0        0        0        0        0        0
+
+ County:           ST. LOUIS CITY Pavement preservation treatment and repairs from McCausland Avenue to Sarah Street.                                      Engineering:      3       122       0        0        0        0
+
+ Route:            IS 64                 Federal:     801      State :         89       Local :   0        Estimated Total: 893                                   R/W:       0        0        0        0        0        0
+
+ Project No.:      SL0129                Anticipated Federal Funds : NHPP                                    Award Date : 10/2026                          Construction:     0       768       0        0        0        0
+
+ Length:           3.22                  Let With :                                                          Future Cost : 0                                     FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7320T-24                                                                                                                           Payback:      0        0        0        0        0        0
+                                         Bridge rehabilitation from west of Compton Avenue to west of Clayton Avenue. Project involves bridge A3594.       Engineering:    3,726    2,282      0        0        0        0
+ County:           ST. LOUIS CITY
+                                                                                                                                                                  R/W:       0        0        0        0        0        0
+ Route:            IS 64                 Federal:     31,854   State :         3,539    Local :   0        Estimated Total: 39,119
+                                                                                                                                                           Construction:     0      33,111     0        0        0        0
+ Project No.:      6I3574                Anticipated Federal Funds : NHPP                                    Award Date : 6/2027
+ Length:           1.05                  Let With : 6I3441 6I3502 6I3503 SL0087                              Future Cost : 0                                     FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7171S-22                                                                                                                           Payback:      0        0        0        0        0        0
+                                         Bridge rehabilitation on the Stan Musial Veterans Memorial Bridge over the Mississippi River. Project             Engineering:     153     1,050    1,058      0        0        0
+ County:           ST. LOUIS CITY
+                                         involves bridge A6500. $8,045,000 IDOT funds.
+                                                                                                                                                                  R/W:       0        0        0        0        0        0
+ Route:            IS 70                 Federal:     9,606    State :         0        Local :   8,045    Estimated Total: 17,804
+                                                                                                                                                           Construction:     0        0      15,543     0        0        0
+ Project No.:      SL0084                Anticipated Federal Funds : NHPP                                    Award Date : 2027
+ Length:           0.53                  Let With :                                                          Future Cost : 0                                     FFOS:       0       500     7,545      0        0        0
+
+ MPO:           Y Tip No. : 7230A-23                                                                                                                           Payback:      0        0        0        0        0        0
+
+
+
+
+Jun 2, 2026                 Section 4 - 31                               District : ST. LOUIS                                     TMA                       Dollars in Thousands
+                                                                                                                                                                                 STATE FISCAL YEAR PROJECT
+                                                                                                                                                       a
+                                                                                                                                                                                         BUDGETING
+                    2027 - 2031 Highway and Bridge Construction Schedule                                                                               a                   Prior    7/2026   7/2027   7/2028   7/2029   7/2030
+                                                                                                                                                       a                   Prog     6/2027   6/2028   6/2029   6/2030   6/2031
+                                         Bridge washing on I-70, I-55, and I-255 over the Mississippi River. Project involves bridges A1500, A1850,        Engineering:      0        5        5        5        5       73
+ County:           ST. LOUIS CITY
+                                         A4936, and A6500.
+                                                                                                                                                                  R/W:       0        0        0        0        0        0
+ Route:            IS 70                 Federal:     1,087    State :         121      Local :    0        Estimated Total: 1,208
+                                                                                                                                                           Construction:     0        0        0        0        0      1,115
+ Project No.:      SL0318                Anticipated Federal Funds : NHPP                                      Award Date : 2031
+ Length:           1.01                  Let With :                                                            Future Cost : 0                                   FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7564R-27                                                                                                                           Payback:      0        0        0        0        0        0
+                                         Pavement resurfacing, replace guardrail, signage from Rte. 367 to Kingshighway Boulevard, and on South            Engineering:      0       10       10       20       40        0
+ County:           ST. LOUIS CITY
+                                         Outer Road 70 from east of Union Boulevard to Kingshighway Boulevard.
+                                                                                                                                                                  R/W:       0        0        0        0        0        0
+ Route:            N OR 70               Adv. CN:     441      State :         110      Local :    0        Estimated Total: 551
+                                                                                                                                                           Construction:     0        0        0        0       471       0
+ Project No.:      SL0320B               Anticipated Federal Funds : AC-STBG                                   Award Date : 2030
+ Length:           0.26                  Let With : SL0320                                                     Future Cost : 0                                   FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7564Q-27                                                                                                                           Payback:      0        0        0        0        0        0
+                                   Payment to IDOT to add navigation lighting on the Martin Luther King Bridge and Clark Bridge over the                   Engineering:      0       21        0        0        0        0
+ County:        ST. LOUIS CITY
+                                   Mississippi River. Project involves bridges A4278 and A4856.
+                CST DR MARTIN                                                                                                                                     R/W:       0        0        0        0        0        0
+ Route:         LUTHER KING Federal:             257      State :       64      Local :     0      Estimated Total: 321
+                BRG                                                                                                                                        Construction:     0       300       0        0        0        0
+ Project No.:   SL0189             Anticipated Federal Funds : NHPP                                  Award Date : /                                              FFOS:       0        0        0        0        0        0
+ Length:        0.54               Let With :                                                        Future Cost : 0
+ MPO:         Y Tip No. : 7322S-26                                                                                                                             Payback:      0        0        0        0        0        0
+ County:           ST. LOUIS CITY Bridge rehabilitation at I-64. Project involves bridge A3740.                                                            Engineering:     207      67        0        0        0        0
+                   RP GRAND                                                                                                                                       R/W:       0        0        0        0        0        0
+ Route:                          Federal:             776      State :         194      Local :    0        Estimated Total: 1,177
+                   BLVD TO IS64W
+                                                                                                                                                           Construction:     0       903       0        0        0        0
+ Project No.:      6I3503                Anticipated Federal Funds : NHPP                                      Award Date : 6/2027
+ Length:           0.00                  Let With : 6I3441 6I3502 6I3574 SL0087                                Future Cost : 0                                   FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 6991R-20                                                                                                                           Payback:      0        0        0        0        0        0
+                                         Pavement resurfacing, modify lighting from I-270 to Hall Street, and replace signal at St. Louis Riverfront       Engineering:     104      248       0        0        0        0
+ County:           ST. LOUIS CITY
+                                         Trail.
+                                                                                                                                                                  R/W:       0        0        0        0        0        0
+ Route:            RT H                  Federal:     2,508    State :         627      Local :    0        Estimated Total: 3,239
+ Project No.:      SL0065                Anticipated Federal Funds : NHPP                                      Award Date : 1/2027                         Construction:     0      2,887      0        0        0        0
+ Length:           3.54                  Let With :                                                            Future Cost : 0                                   FFOS:       0        0        0        0        0        0
+                  Tip No. :
+ MPO:           Y                                                                                                                                              Payback:      0        0        0        0        0        0
+                  7229M-23
+
+
+
+
+Jun 2, 2026                 Section 4 - 32                               District : ST. LOUIS                                      TMA                      Dollars in Thousands
+                                                                                                                                                                           STATE FISCAL YEAR PROJECT
+                                                                                                                                                 a
+                                                                                                                                                                                   BUDGETING
+                    2027 - 2031 Highway and Bridge Construction Schedule                                                                         a                   Prior    7/2026   7/2027   7/2028   7/2029   7/2030
+                                                                                                                                                 a                   Prog     6/2027   6/2028   6/2029   6/2030   6/2031
+                                  Bridge replacement on Weber Road, Loughborough Avenue over I-55, ramp realignment on northbound I-55               Engineering:    1,045     10      1,036      0        0        0
+ County:           ST. LOUIS CITY ramp to Idaho Avenue, and on ramp at Loughborough Avenue. Project involves bridges A0918 and A1077.
+                                                                                                                                                            R/W:       0       75        0        0        0        0
+ Route:            CST WEBER RD Federal:            13,219   State :         3,305    Local :    0        Estimated Total: 17,569                    Construction:     0        0      15,403     0        0        0
+ Project No.:      6S3442              Anticipated Federal Funds : NHPP                                        Award Date : 2027
+                                                                                                                                                           FFOS:       0        0        0        0        0        0
+ Length:           0.13                Let With :                                                              Future Cost : 0
+ MPO:           Y Tip No. : 6991U-20                                                                                                                     Payback:      0        0        0        0        0        0
+                                   Bridge rehabilitation over Terra West Belt Railroad and I-70, Rte. 366 and Rte. 30 over the River Des Peres       Engineering:     65       95       369       0        0        0
+ County:        ST. LOUIS CITY Drainage Channel, and Rte. 115 over Terra West Belt Railroad. Project involves bridges A0482, A3208, A7167,
+                                   and A7168.                                                                                                               R/W:       0        0        0        0        0        0
+                CST WEST
+ Route:         FLORISSANT         Federal:      3,902    State :    975       Local :      0         Estimated Total: 4,942                         Construction:     0        0      4,413      0        0        0
+                AVE
+ Project No.:   6S3552             Anticipated Federal Funds : NHPP                                     Award Date : 2028                                  FFOS:       0        0        0        0        0        0
+ Length:        0.56               Let With :                                                           Future Cost : 0
+ MPO:         Y Tip No. : 7219H-22                                                                                                                       Payback:      0        0        0        0        0        0
+
+ County:           VARIOUS             Payback beginning in SFY 2008 for Safe and Sound bridges in the St. Louis District.                           Engineering:      0        0        0        0        0        0
+
+ Route:            VARIOUS             Federal:     0        State :         6,550    Local :    0        Estimated Total: 27,338                           R/W:      30        0        0        0        0        0
+
+ Project No.:      5B0800U             Anticipated Federal Funds : STATE                                       Award Date : 2033                     Construction:     0        0        0        0        0        0
+
+ Length:           0.00                Let With :                                                              Future Cost : 2,001 - 5,000                 FFOS:      30        0        0        0        0        0
+
+ MPO:           Y Tip No. : 4772-08                                                                                                                      Payback:    20,758   1,310    1,310    1,310    1,310    1,310
+
+ County:           VARIOUS             Upgrade pedestrian facilities to comply with the ADA Transition Plan throughout the St. Louis District.       Engineering:     291      691       0        0        0        0
+
+ Route:            VARIOUS             Adv. CN:     6,273    State :         1,568    Local :    0        Estimated Total: 8,132                            R/W:       0        0        0        0        0        0
+
+ Project No.:      6P3510E             Anticipated Federal Funds : AC-STBG                                     Award Date : 12/2026                  Construction:     0      7,150      0        0        0        0
+
+ Length:           0.00                Let With :                                                              Future Cost : 0                             FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7500                                                                                                                         Payback:      0        0        0        0        0        0
+
+ County:           VARIOUS             Emergency response operations and staffing in the St. Louis District.                                         Engineering:      4        1        0        0        0        0
+
+ Route:            VARIOUS             Federal:     0        State :         2,856    Local :    0        Estimated Total: 2,860                            R/W:       0        0        0        0        0        0
+
+ Project No.:      SL0096B             Anticipated Federal Funds : STATE                                       Award Date : /                        Construction:     0      2,855      0        0        0        0
+
+ Length:           0.00                Let With :                                                              Future Cost : 0                             FFOS:       0        0        0        0        0        0
+
+ MPO:           Y Tip No. : 7265P-23                                                                                                                     Payback:      0        0        0        0        0        0
+
+
+
+
+Jun 2, 2026               Section 4 - 33                               District : ST. LOUIS                                       TMA                 Dollars in Thousands
+                                                                                     STATE FISCAL YEAR PROJECT BUDGETING
+       2027 - 2031 Highway and Bridge Construction                                       Prior        7/2026     7/2027       7/2028     7/2029    7/2030
+                        Schedule                                           FFOS:
+                                                                                          Prog
+                                                                                           659
+                                                                                                      6/2027
+                                                                                                      23,623
+                                                                                                                 6/2028
+                                                                                                                   8,631
+                                                                                                                              6/2029
+                                                                                                                                  0
+                                                                                                                                         6/2030
+                                                                                                                                              0
+                                                                                                                                                   6/2031
+                                                                                                                                                       0
+                                                                        Total RW:         2,241        8,426       6,592         265         11        0
+                                                               Total Construction:         697       486,315     270,425      365,475    234,521   150,840
+                                                                        Paybacks:        20,758        1,310       1,310        1,310      1,310     1,310
+                                                                        Sub-Total:       23,696      496,051     278,327      367,050    235,842   152,150
+                                                                Total Engineering:       76,361       63,856      30,361       33,052     17,992    12,106
+                                                                     Grand Total:       100,057      559,907     308,688      400,102    253,834   164,256
+                                                               a
+                                                                                                    2027         2028         2029       2030       2031
+ TMA : Y                                                                                State:     80,591       62,414       72,824     37,960     37,295
+                                                                                     AC State:     26,615       52,840       30,818      5,332     34,666
+                                                                                        Local:       500         7,826          0          0          0
+ a                                                                                   Sub total:   107,706      123,080      103,642     43,292     71,961
+ Project Count : 224                                           a
+ N                                                                   Federal
+
+
+
+
+                                                                          Sub-total Federal:      452,201      185,608      296,460     210,542     92,295
+                                                                              Grand Total:        559,907      308,688      400,102     253,834    164,256
+
+
+
+
+Jun 2, 2026            Section 4 - 46   District : ST. LOUIS                    TMA                            Dollars in Thousands

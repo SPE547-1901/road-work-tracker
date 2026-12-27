@@ -18,7 +18,7 @@
   ],
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
-    "attribution": "© OpenStreetMap contributors",
+    "attribution": "\u00a9 OpenStreetMap contributors",
     "maxZoom": 18
   },
   "newsTitle": "Latest agency news",
@@ -88,5 +88,24 @@
     "maxAgeDays": 30
   },
   "reports": "config/reports/example-mo-il.json",
-  "endedKeepDays": 14
+  "endedKeepDays": 14,
+  "planned": [
+    {
+      "id": "modot-plan",
+      "type": "modot-pdf",
+      "label": "MoDOT",
+      "state": "Missouri",
+      "section": "SL",
+      "_about": "MoDOT's STIP construction schedule for one district (SL = St. Louis District). Needs pdftotext."
+    },
+    {
+      "id": "idot-plan",
+      "type": "idot-xlsx",
+      "label": "IDOT",
+      "state": "Illinois",
+      "district": "8",
+      "page": "https://idot.illinois.gov/programs-and-projects/multimodal-transportation/multi-year-program--highway-and-multimodal.html",
+      "annualPage": "https://idot.illinois.gov/programs-and-projects/highway/annual-highway-improvement-program.html"
+    }
+  ]
 }

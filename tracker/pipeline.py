@@ -12,6 +12,7 @@ import os
 import sys
 
 from . import news as news_mod
+from . import planned as planned_mod
 from . import reports as reports_mod
 from .adapters import get as get_adapter
 from .common import bbox_dist, bbox_of, jdump, jload, now_iso, route_family, set_timezone, status_for, tz
@@ -47,6 +48,9 @@ def validate(cfg):
     bb = cfg.get("bbox") or []
     if bb and (len(bb) != 4 or not (bb[0] < bb[2] and bb[1] < bb[3])):
         out.append("bbox must be [minLon, minLat, maxLon, maxLat]")
+    for i, s in enumerate(cfg.get("planned") or []):
+        if s.get("type") not in planned_mod.ADAPTERS or not s.get("id"):
+            out.append(f"planned[{i}] needs an 'id' and a 'type' of: {', '.join(sorted(planned_mod.ADAPTERS))}")
     seen = set()
     for i, s in enumerate(cfg.get("sources") or []):
         if not s.get("id") or not s.get("type"):
@@ -190,6 +194,20 @@ def refresh(cfg, stored, meta, cache_dir, offline=False, only=None, with_news=Tr
     return out, status
 
 
+class _PlannedCache(dict):
+    """Raw planned-source downloads cached beside the feed responses, so --offline can rebuild them."""
+
+    def __init__(self, cache_dir):
+        super().__init__()
+        self.dir = cache_dir
+
+    def get(self, sid, default=None):
+        return jload(os.path.join(self.dir, "planned-" + sid + ".json"), default)
+
+    def __setitem__(self, sid, raw):
+        jdump(raw, os.path.join(self.dir, "planned-" + sid + ".json"))
+
+
 def run(cfg, out_dir, cache_dir, offline=False, only=None):
     os.makedirs(out_dir, exist_ok=True)
     prev = jload(os.path.join(out_dir, "projects.json"), {}) or {}
@@ -197,6 +215,11 @@ def run(cfg, out_dir, cache_dir, offline=False, only=None):
     stored = {p["id"]: p for p in prev.get("projects", [])}
     out, status = refresh(cfg, stored, meta, cache_dir, offline, only)
     now = status["lastRefresh"]
+    plan = planned_mod.refresh_planned(cfg, jload(os.path.join(out_dir, "planned.json"), {}) or {}, out, offline=offline,
+                                       cache=_PlannedCache(cache_dir))
+    if plan is not None:
+        jdump(plan, os.path.join(out_dir, "planned.json"))
+        status["planned"] = plan["sources"]
     jdump({"generated": now, "region": cfg["id"], "projects": out}, os.path.join(out_dir, "projects.json"))
     jdump(status, os.path.join(out_dir, "status.json"), pretty=True)
     jdump(public_region(cfg), os.path.join(out_dir, "region.json"), pretty=True)
