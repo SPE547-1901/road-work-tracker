@@ -8,7 +8,7 @@ Each project shows:
 - description, lanes, hours, detours, restrictions, contractor;
 - every source that reports it, including agency news releases matched to it by route.
 
-It's a static site (one HTML file plus three JSON files) and a small Python pipeline that refreshes the JSON on a schedule. No server, database, or API keys are required for the built-in sources. GitHub Actions can run the refresh and host the site on GitHub Pages for free.
+It's a static site (one HTML file plus three JSON files) and a small Python pipeline that refreshes the JSON each time it runs. No server, database, or API keys are required for the built-in sources. GitHub Actions can run the refresh and host the site on GitHub Pages for free.
 
 It works for any US state, metro area or group of states. One command starts a config from the federal registry of work-zone feeds, and two worked examples ship with it.
 
@@ -70,7 +70,7 @@ python -m unittest discover tests                              # offline tests
 2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
 3. In **Settings → Secrets and variables → Actions → Variables**, add `REGION` = your config's id (the file name without `.json`). Until it's set, the workflow publishes the site but skips the data refresh.
 4. If a feed needs an API key, add it under **Secrets** and pass it through in `.github/workflows/refresh.yml` (see the comment there). Reference it in the config as `"${NAME}"`.
-5. Run the **Refresh data and publish** workflow once from the Actions tab. Scheduled runs are off by default (uncomment the `schedule:` block in `.github/workflows/refresh.yml` to run it daily); each run commits the new `site/data/*.json`, and redeploys.
+5. Run the **Refresh data and publish** workflow from the Actions tab. It runs only when you start it, so run it again after changing the config or page, or whenever you want fresh data. To refresh daily instead, uncomment the `schedule:` block in `.github/workflows/refresh.yml`. Each run commits the new `site/data/*.json`, and redeploys.
 
 Any static host works too (Netlify, Cloudflare Pages, S3): publish the `site/` folder and run the pipeline on a schedule.
 
