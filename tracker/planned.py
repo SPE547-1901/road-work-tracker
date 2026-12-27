@@ -122,30 +122,38 @@ def _pretty_loc(s):
 
 
 def idot_build(raw, src, region):
-    label, seen, out = src.get("label", "IDOT"), set(), []
+    """One item per route + location + county + year. The workbooks list each phase of a project on its own row
+    (overlay, construction engineering, land acquisition...): construction rows are added up and the engineering rows
+    beside them dropped. A project with only engineering rows is marked `engineering`."""
+    label, groups, out = src.get("label", "IDOT"), {}, []
     for r in raw["rows"]:
         year = _num(r.get("ProgrammedYear", r.get("Program Year")))
         county = clean(r.get("Counties")).upper().replace("STATE-WIDE", "").strip()
         route, loc = clean(r.get("Routes")), clean(r.get("Location"))
-        work = clean(r.get("Improvements"))
         if not year or not route:
             continue
         key = (re.sub(r"\W+", "", route.upper()), re.sub(r"\W+", "", loc.upper()), county, year)
-        if key in seen:  # the annual list repeats projects the multi-year list already has
-            continue
-        seen.add(key)
-        eng = bool(ENGINEERING.search(work)) or "VARIOUS" in route.upper() and not loc
-        cost = _num(r.get("CurrentAmount", r.get("Estimated Cost")))
-        counties = [] if county in ("", "DISTRICT-WIDE") else [title_case(county)]
+        g = groups.setdefault(key, {"route": route, "loc": loc, "county": county, "year": year, "rows": []})
+        if not g["rows"] or r.get("_kind") == g["rows"][0].get("_kind"):  # the annual list repeats multi-year projects
+            g["rows"].append(r)
+    for key, g in groups.items():
+        route, loc, county, year = g["route"], g["loc"], g["county"], g["year"]
+        built = [r for r in g["rows"] if not all(ENGINEERING.search(w) for w in clean(r.get("Improvements")).split(","))]
+        rows = built or g["rows"]
+        costs = [c for c in (_num(r.get("CurrentAmount", r.get("Estimated Cost"))) for r in rows) if c is not None]
+        main = max(rows, key=lambda r: _num(r.get("CurrentAmount", r.get("Estimated Cost"))) or 0)
+        work = list(dict.fromkeys(w.strip() for r in [main] + rows for w in clean(r.get("Improvements")).split(",") if w.strip()))
         out.append({
             "id": "pl-il-" + hashlib.sha1(repr(key).encode()).hexdigest()[:10],
             "source": label, "state": src.get("state", "Illinois"),
             "route": title_case(route) if not re.match(r"^\s*(I|US|ILL|IL)\b", route, re.I) else _route(route),
-            "location": _pretty_loc(loc), "counties": counties, "districtWide": county == "DISTRICT-WIDE",
-            "workType": title_case(work), "category": title_case(clean(r.get("TampCategoryName"))),
+            "location": _pretty_loc(loc), "counties": [] if county in ("", "DISTRICT-WIDE") else [title_case(county)],
+            "districtWide": county == "DISTRICT-WIDE",
+            "workType": title_case(", ".join(work)), "category": title_case(clean(main.get("TampCategoryName"))),
             "year": year, "yearLabel": f"FY{year}", "when": f"Programmed FY{year}", "sortKey": f"{year}-07",
-            "cost": cost, "miles": r.get("MILES") or r.get("Miles") or None,
-            "engineering": eng, "sourceUrl": src.get("page", ""), "sourceFile": r.get("_file", ""),
+            "cost": sum(costs) if costs else None, "miles": main.get("MILES") or main.get("Miles") or None,
+            "engineering": not built or ("VARIOUS" in route.upper() and not loc),
+            "sourceUrl": src.get("page", ""), "sourceFile": main.get("_file", ""),
         })
     return out
 
@@ -205,9 +213,26 @@ def _field(block, pat):
     return m.group(1).strip() if m else ""
 
 
+PAGE_FOOT = re.compile(r"^\s*[A-Z][a-z]{2} \d{1,2}, \d{4}\s+Section \d")
+PAGE_HEAD_END = re.compile(r"^\s*(a\s+)?Prog\.?\s+\d{1,2}/\d{4}")
+TIP_NO = re.compile(r"\d{4}[A-Z]{1,2}(-\d{2})?")
+
+
+def modot_lines(text):
+    """The schedule's lines without each page's column header and footer. No header, no projects on the page."""
+    out = []
+    for page in text.split("\f"):
+        lines = page.splitlines()
+        head = next((i for i, ln in enumerate(lines[:15]) if PAGE_HEAD_END.match(ln)), None)
+        if head is None or "PROJECT DESCRIPTION KEY" in page:  # cover, legend (holds an example block) and totals pages
+            continue
+        out += [ln for ln in lines[head + 1:] if not PAGE_FOOT.match(ln)]
+    return out
+
+
 def modot_blocks(text):
     """Split the schedule into one block per project: from after the previous project's MPO line to its own."""
-    lines, blocks, cur = text.splitlines(), [], []
+    lines, blocks, cur = modot_lines(text), [], []
     for ln in lines:
         cur.append(ln)
         if re.match(r"^\s*MPO:", ln):
@@ -216,31 +241,61 @@ def modot_blocks(text):
     return [b for b in blocks if any("Project No.:" in x for x in b)]
 
 
+COUNTY = r"County:\s+(ST\. LOUIS CITY\b|[A-Z][A-Z .'-]*?(?=\s{2,}|\s[A-Z0-9][a-z0-9]|$))"  # a long name sits one space from the text
+
+
+def modot_route(s):
+    """'IS 64' -> 'I-64', 'RT N' -> 'Route N', 'N OR 64' -> 'N Outer Road 64', 'CST WEBER RD' (city or county street)
+    -> 'Weber Rd'; ramps: 'RP IS270E TO IS70W' -> 'Ramp I-270 E to I-70 W'."""
+    s = clean(s)
+    if re.match(r"(CST|CRD) |VARIOUS$", s):
+        return title_case(re.sub(r"^(CST|CRD) ", "", s))
+    s = re.sub(r"^([NSEW]) OR (?=\d)", r"\1 Outer Road ", re.sub(r"^RT (?=[A-Z]{1,2}$)", "Route ", s))
+    if not s.startswith("RP "):
+        return re.sub(r"^(US|MO)\s*(\d+)", r"\1 \2", re.sub(r"^IS\s*", "I-", s))
+    out = []
+    for w in s[3:].split():
+        m = re.fullmatch(r"(IS|US|MO|RT)(\d+|[A-Z]{1,2}?)([NSEW])", w)
+        if m:
+            out.append({"IS": "I-", "US": "US ", "MO": "MO ", "RT": "Route "}[m.group(1)] + m.group(2) + " " + m.group(3))
+        else:
+            out.append("to" if w == "TO" else title_case(w))
+    return "Ramp " + " ".join(out)
+
+
 def modot_parse(block):
     joined = "\n".join(block)
-    pno = _field(joined, r"Project No\.:\s+([A-Z]{1,3}\d+[A-Z]?)")
+    pno = _field(joined, r"Project No\.:[ ]+([A-Z0-9]*\d[A-Z0-9]*)\b")  # SL0148, 6I3502, 5B0800U
     if not pno:
         return None
-    county = _field(joined, r"County:\s+([A-Z][A-Z .'-]+?)(?:\s{2,}|$)")
-    route = _field(joined, r"Route:\s+([A-Z0-9 ]+?)\s{2,}")
+    m = re.search(COUNTY, joined, re.M)
+    county = m.group(1).strip() if m else ""
     length = _field(joined, r"Length:\s+([\d.]+)")
     award = _field(joined, r"Award Date\s*:\s*(\S+)")
     total = _money(_field(joined, r"Estimated Total:\s*([\d,]+)"))
     cons = re.search(r"Construction:\s+((?:[\d,]+\s+){1,5}[\d,]+)", joined)
     cons = [_money(x) or 0 for x in cons.group(1).split()] if cons else []
-    desc = []
+    text_col = next((ln.find("Anticipated Federal") for ln in block if "Anticipated Federal" in ln), 0)
+    desc, route = [], []
     for ln in block:
         cut = min([ln.find(c) for c in RIGHT_COLS if c in ln] or [len(ln)])
         left = ln[:cut].rstrip()
-        m = re.match(r"^\s*County:\s+[A-Z][A-Z .'-]+?\s{2,}(.*)$", left)
+        m = re.search(COUNTY, left)
         if m:
-            left = m.group(1)
+            left = left[m.end():]
+        elif "Route:" in left:
+            route.append(_field(left, r"Route:\s+(\S.*?)\s+(?:Federal|Adv)"))
+            continue
         elif LABELS.match(left) or not left.strip():
             continue
+        elif len(left) - len(left.lstrip()) < text_col - 10:  # left column: a long route name wraps around "Route:"
+            frag, _, left = left.strip().partition("  ")
+            if not TIP_NO.fullmatch(frag) and not frag.startswith("Tip No"):
+                route.append(frag)
         left = re.sub(r"\s+Tip No\.?\s*:.*$", "", left).strip()
-        if left and not re.match(r"^(Federal|Adv\.? ?CN|Anticipated|Let With|Prog\b|\d)", left):
+        if left and not TIP_NO.fullmatch(left) and not re.match(r"^(Federal|Adv\.? ?CN|Anticipated|Let With)\b", left):
             desc.append(left)
-    return {"projectNo": pno, "county": county, "route": route, "miles": float(length) if length else None,
+    return {"projectNo": pno, "county": county, "route": clean(" ".join(route)), "miles": float(length) if length else None,
             "award": award, "total": total, "construction": cons, "description": clean(" ".join(desc))}
 
 
@@ -268,8 +323,7 @@ def modot_build(raw, src, region):
                 if v and base:
                     fy, when, sk = base + i, f"Construction FY{base + i}", f"{base + i}-07"
                     break
-        route = re.sub(r"^IS\s*", "I-", p["route"]) if p["route"] else ""
-        route = re.sub(r"^(US|MO)\s*(\d+)", r"\1 \2", route)
+        route = modot_route(p["route"])
         if any(o["programNo"] == p["projectNo"] for o in out):  # one project listed under several counties or pages
             o = next(o for o in out if o["programNo"] == p["projectNo"])
             c = title_case(p["county"])

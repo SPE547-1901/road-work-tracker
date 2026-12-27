@@ -1,6 +1,7 @@
 """Offline tests for planned (multi-year program) projects: python -m unittest discover tests"""
 import datetime as dt
 import os
+import re
 import unittest
 from unittest import mock
 
@@ -35,6 +36,15 @@ class IdotTests(unittest.TestCase):
         self.assertEqual(len(planned.idot_build({"rows": r + r}, {}, {})), 3)
 
 
+    def test_engineering_row_does_not_hide_the_construction_row(self):
+        base = {"Routes": "GOSHEN RD", "Location": "AT X", "Counties": "MADISON", "ProgrammedYear": "2028", "_kind": "myp"}
+        rows = [dict(base, Improvements=" LAND ACQUISITION", CurrentAmount=1140000),
+                dict(base, Improvements=" RECONSTRUCTION", CurrentAmount=17519000),
+                dict(base, Improvements=" RECONSTRUCTION", CurrentAmount=17519000, _kind="annual")]
+        it, = planned.idot_build({"rows": rows}, {}, {})
+        self.assertEqual((it["engineering"], it["cost"], it["workType"]), (False, 17519000, "Reconstruction"))
+
+
 class ModotTests(unittest.TestCase):
     def items(self):
         raw = {"url": "https://x/documents/2027Sec04SL.pdf", "text": fx("modot-schedule.txt", "r")}
@@ -45,6 +55,26 @@ class ModotTests(unittest.TestCase):
         self.assertEqual((it["route"], it["counties"], it["cost"], it["miles"]), ("MO 100", ["St. Louis"], 12505000, 5.93))
         self.assertIn("Westglen Farms Drive", it["location"])
         self.assertEqual((it["year"], it["when"]), (2028, "Award 2028"))
+
+    def test_every_project_number_in_the_schedule_becomes_an_item(self):
+        want = set(re.findall(r"Project No\.: +(\S*\d\S*)", fx("modot-schedule.txt", "r")))
+        self.assertEqual(set(self.items()), want)
+        self.assertTrue(any(n.startswith("6I") for n in want))  # older numbers start with a digit
+
+    def test_no_page_furniture_in_the_text(self):
+        for i in self.items().values():
+            self.assertNotRegex(i["route"] + " " + i["location"], r"Section \d|BUDGETING|Prog\b|Dollars|Tip No|East-West")
+            self.assertRegex(i["location"], r"^[A-Z]")
+            self.assertTrue(i["counties"] and i["route"])
+
+    def test_text_continuing_with_a_number_and_wrapped_routes(self):
+        it = self.items()
+        self.assertIn("east of Rte. 30, rest area", it["SL0038"]["location"])  # line break before "30,"
+        self.assertEqual(it["6S3583B"]["route"], "MO 100")  # first project after the cover pages
+        self.assertEqual(it["6I3503"]["counties"], ["St. Louis City"])  # one space from the description
+        self.assertEqual(it["6I3503"]["location"], "Bridge rehabilitation at I-64. Project involves bridge A3740.")
+        self.assertEqual(it["SL0086"]["route"], "Ramp I-270 E to I-70 W")
+        self.assertEqual(it["6S3552"]["route"], "West Florissant Ave")
 
     def test_month_award_and_fiscal_year(self):
         self.assertEqual(self.items()["SL0295"]["when"], "Award June 2027")
