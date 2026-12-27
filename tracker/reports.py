@@ -6,16 +6,40 @@ Region config: "reports": "config/reports/<region>.json", holding {"reports": [.
    "start": "2026-11-02", "end": "2026-11-14", "impact": "One lane", "counties": ["Madison"],
    "workType": "Pavement repairs", "description": "In your own words.",
    "coords": [[-90.01, 38.68], [-89.92, 38.72]],    # a line to draw, or
-   "trace": "idot",                                 # the id of a source whose adapter can trace route from->to
+   "trace": "idot",                                 # id of a source whose adapter can trace route from->to;
+                                                    # left out, the first source that can, matching "state" if given
    "sources": [{"kind": "social", "name": "@IDOTDistrict8 on X", "url": "...", "date": "2026-10-30",
                 "summary": "..."}]}
 Reports past their end date are dropped. Reports already stored carry forward while still running.
 """
 import hashlib
+import json
+import os
 import sys
 
 from .adapters import get as get_adapter
 from .common import bbox_dist, bbox_of, clean, route_family, rnd, today
+
+
+def _state_name(code):
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "data", "states.json")) as f:
+            return json.load(f).get(code, {}).get("name", "")
+    except (OSError, ValueError):
+        return ""
+
+
+def _default_trace(r, srcs):
+    """The configured source that can trace this report's route: the first whose adapter has `trace` and whose
+    `state` matches the report's `state` ("IL" or "Illinois"). With no `state` on the report, the first that can trace."""
+    st = (r.get("state") or "").strip().upper()
+    names = {st, _state_name(st).upper()} - {""}
+    for sid, src in srcs.items():
+        if not getattr(get_adapter(src["type"]), "trace", None):
+            continue
+        if not st or src.get("state", "").upper() in names:
+            return sid
+    return None
 
 
 def build(specs, projects, cfg):
@@ -25,8 +49,9 @@ def build(specs, projects, cfg):
         if (r.get("end") or "9999") < t:
             continue
         coords = [rnd(c) for c in r.get("coords") or []]
-        if not coords and r.get("trace") in srcs:
-            src = srcs[r["trace"]]
+        tid = r.get("trace") or (None if coords else _default_trace(r, srcs))
+        if not coords and tid in srcs:
+            src = srcs[tid]
             fn = getattr(get_adapter(src["type"]), "trace", None)
             try:
                 coords = fn(src, r["route"], r["from"], r["to"]) if fn else None
@@ -40,7 +65,7 @@ def build(specs, projects, cfg):
         key = hashlib.sha1(f"{r['route']}|{r.get('from')}|{r.get('to')}|{r.get('direction', '')}".lower().encode()).hexdigest()[:12]
         loc = f"{r['from']} to {r['to']}" if r.get("from") and r.get("to") else clean(r.get("location"))
         out.append({
-            "id": "rp-" + key, "source": r.get("source") or (srcs.get(r.get("trace")) or {}).get("label", "Agency"),
+            "id": "rp-" + key, "source": r.get("source") or (srcs.get(tid) or {}).get("label", "Agency"),
             "route": r["route"], "direction": r.get("direction", ""), "location": loc,
             "counties": r.get("counties", []), "nearTown": r.get("nearTown", ""),
             "description": r.get("description", ""), "workType": r.get("workType", "Roadwork"),

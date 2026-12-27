@@ -78,14 +78,15 @@ def public_region(cfg):
     return pub
 
 
-def run(cfg, out_dir, cache_dir, offline=False, only=None):
+def refresh(cfg, stored, meta, cache_dir, offline=False, only=None, with_news=True):
+    """One refresh in memory: stored projects (by id) and the last status in, (projects, status) out.
+
+    No output files are written, so other front ends (a database, a different page) can reuse it.
+    `with_news=False` leaves news to the caller: status["news"] is then the stored value, untouched.
+    """
     set_timezone(cfg.get("timezone", "America/Chicago"))
-    os.makedirs(out_dir, exist_ok=True)
     os.makedirs(cache_dir, exist_ok=True)
     now = now_iso()
-    prev = jload(os.path.join(out_dir, "projects.json"), {}) or {}
-    meta = jload(os.path.join(out_dir, "status.json"), {}) or {}
-    stored = {p["id"]: p for p in prev.get("projects", [])}
 
     sources, projects, hold = {}, [], dict(meta.get("feedHold") or {})
     for src in cfg["sources"]:
@@ -170,10 +171,14 @@ def run(cfg, out_dir, cache_dir, offline=False, only=None):
         except (TypeError, ValueError):
             age = ENDED_KEEP_DAYS
         if not old.get("liveReport") and not old.get("reportOnly") and age < cfg.get("endedKeepDays", ENDED_KEEP_DAYS):
-            out.append(dict(old, status="ended", endedNote="No longer listed by the agency feed"))
+            out.append(dict(old, status="ended", endedNote=cfg.get("endedNote", "No longer listed by the agency feed")))
 
-    items = news_mod.collect(cfg, out, (meta.get("news") or {}).get("items"))
-    news_mod.attach(out, items)
+    if with_news:
+        items = news_mod.collect(cfg, out, (meta.get("news") or {}).get("items"))
+        news_mod.attach(out, items)
+        news = {"items": items, "checked": now}
+    else:
+        news = meta.get("news")
 
     counts = {}
     for p in out:
@@ -181,9 +186,19 @@ def run(cfg, out_dir, cache_dir, offline=False, only=None):
     out.sort(key=lambda p: p["id"])
     # the first run sees everything for the first time; the page doesn't call those "new"
     status = {"lastRefresh": now, "firstRefresh": meta.get("firstRefresh") or now, "sources": sources, "counts": counts, "feedHold": hold,
-              "news": {"items": items, "checked": now}}
+              "news": news}
+    return out, status
+
+
+def run(cfg, out_dir, cache_dir, offline=False, only=None):
+    os.makedirs(out_dir, exist_ok=True)
+    prev = jload(os.path.join(out_dir, "projects.json"), {}) or {}
+    meta = jload(os.path.join(out_dir, "status.json"), {}) or {}
+    stored = {p["id"]: p for p in prev.get("projects", [])}
+    out, status = refresh(cfg, stored, meta, cache_dir, offline, only)
+    now = status["lastRefresh"]
     jdump({"generated": now, "region": cfg["id"], "projects": out}, os.path.join(out_dir, "projects.json"))
     jdump(status, os.path.join(out_dir, "status.json"), pretty=True)
     jdump(public_region(cfg), os.path.join(out_dir, "region.json"), pretty=True)
-    print(json.dumps({"sources": sources, "projects": len(out), "counts": counts, "news": len(items)}))
+    print(json.dumps({"sources": status["sources"], "projects": len(out), "counts": status["counts"], "news": len((status["news"] or {}).get("items", []))}))
     return status

@@ -154,5 +154,35 @@ class TestInit(unittest.TestCase):
             init_mod.parse_states("MO,Atlantis")
 
 
+class TestRefresh(FixedToday):
+    def test_refresh_in_memory_keeps_stored_and_skips_news(self):
+        feed = json.loads(fixture("wzdx-v4.geojson"))
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(wzdx, "fetch", return_value=feed):
+            first, st1 = pipeline.refresh(REGION, {}, {}, d, with_news=False)
+            self.assertTrue(first and st1["sources"]["wz"]["ok"])
+            self.assertIsNone(st1["news"])                      # news left to the caller
+            second, st2 = pipeline.refresh(REGION, {p["id"]: p for p in first}, st1, d, with_news=False)
+            self.assertEqual([p["id"] for p in first], [p["id"] for p in second])
+            self.assertEqual(first[0]["firstSeen"], second[0]["firstSeen"])
+            self.assertEqual(os.listdir(d), ["wz.json"])        # only the feed cache is written
+
+
+class TestHttp(unittest.TestCase):
+    def test_403_is_not_retried_but_503_is(self):
+        import io
+        import urllib.error
+
+        def err(code):
+            return urllib.error.HTTPError("https://x", code, "e", {}, io.BytesIO(b""))
+        with mock.patch("urllib.request.urlopen", side_effect=err(403)) as u, mock.patch.object(common.time, "sleep"):
+            with self.assertRaises(RuntimeError):
+                common.http_get("https://x")
+            self.assertEqual(u.call_count, 1)
+        with mock.patch("urllib.request.urlopen", side_effect=err(503)) as u, mock.patch.object(common.time, "sleep"):
+            with self.assertRaises(RuntimeError):
+                common.http_get("https://x", tries=3)
+            self.assertEqual(u.call_count, 3)
+
+
 if __name__ == "__main__":
     unittest.main()

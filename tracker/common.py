@@ -6,6 +6,7 @@ import os
 import re
 import ssl
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
@@ -32,8 +33,11 @@ def now_iso():
 
 
 def _ctx():
-    ca = os.environ.get("SSL_CERT_FILE")
-    return ssl.create_default_context(cafile=ca) if ca and os.path.exists(ca) else ssl.create_default_context()
+    """TLS context: honors SSL_CERT_FILE, then a proxy CA bundle at ~/.ccr/ca-bundle.crt if one exists."""
+    for ca in (os.environ.get("SSL_CERT_FILE"), os.path.expanduser("~/.ccr/ca-bundle.crt")):
+        if ca and os.path.exists(ca):
+            return ssl.create_default_context(cafile=ca)
+    return ssl.create_default_context()
 
 
 def http_get(url, params=None, binary=False, tries=3, text=False, headers=None):
@@ -48,6 +52,11 @@ def http_get(url, params=None, binary=False, tries=3, text=False, headers=None):
             if binary:
                 return data
             return data.decode("utf-8", "replace") if text else json.loads(data)
+        except urllib.error.HTTPError as e:
+            err = e
+            if 400 <= e.code < 500 and e.code not in (408, 429):  # blocked or missing: retrying can't help
+                break
+            time.sleep(2 * (i + 1))
         except Exception as e:  # noqa: BLE001
             err = e
             time.sleep(2 * (i + 1))
